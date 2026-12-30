@@ -1,0 +1,7 @@
+# R5 · Timing stress test
+
+Freeze before computing. Retain R3's four arrivals, two empty identical FCFS servers, immediate dispatch, fair ties, no feedback, no messages before both actions, exogenous paths, local recall, inclusive deadline and expected fraction timely. R4 at (short, long, gap, deadline) = (1,3,1,3) remains the primary case.
+
+Vary deterministic service lengths 0 < S ≤ L and arrival gap G > 0, keeping the same common relative deadline D = 3 in physical units. Scaling all times together changes nothing. Include cases with intrinsically late jobs, but identify them separately. Check the entire positive gap axis at S=1,L=3 and the service boundary around the original point. Classify distinct payoff tables, not empirical frequencies. Test whether R4's non-signalling upper bound still has a causal classical cover, for arbitrary joint input laws conditional on public information.
+
+Distinguish a failed sufficient condition, a strict relaxation gap, and a feasible quantum advantage. If the certificate breaks, look for an explanation without changing the objective. Any positive example requires a causal protocol and comparison with all 4096 deterministic causal profiles (shared randomness convexifies) under the same information. Report resource counts, noise and input-independent pre-heralding implications. No postselection, hardware, training, paid resources, or follow-up outside the original trial.
