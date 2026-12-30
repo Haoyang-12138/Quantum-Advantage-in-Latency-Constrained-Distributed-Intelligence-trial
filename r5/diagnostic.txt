@@ -1,0 +1,33 @@
+Random diagnostic
+7 best sampled gain in pp 0.96718599 mask 85 row 650 dot 0.05993359180133047
+8 best sampled gain in pp 1.24092311 mask 221 row 2443 dot 0.2729085601193807
+18 best sampled gain in pp 0.25224646 mask 216 row 2725 dot -0.30534710300048706
+57 best sampled gain in pp 1.41154215 mask 153 row 3370 dot -0.08627819247093778
+58 best sampled gain in pp 1.1365082 mask 221 row 3485 dot 0.5501199988096661
+59 best sampled gain in pp 0.25687083 mask 153 row 3292 dot -0.2367043228194294
+66 best sampled gain in pp 0.13718882 mask 153 row 1733 dot -0.20517662672505677
+68 best sampled gain in pp 0.02657141 mask 102 row 3450 dot -0.689883763428303
+78 best sampled gain in pp 0.0 mask 153 row 2553 dot -1.0
+79 best sampled gain in pp 0.02657141 mask 102 row 3450 dot -0.689883763428303
+Independent paths with equal laws
+7 best sampled gain in pp 1.15059323 mask 68 row 324 dot 0.0
+8 best sampled gain in pp 1.68208688 mask 153 row 294 dot -0.0
+18 best sampled gain in pp 0.22617782 mask 137 row 240 dot 0.018576443930967045
+57 best sampled gain in pp 2.02079478 mask 153 row 294 dot -0.1666666666666667
+58 best sampled gain in pp 0.71115866 mask 153 row 236 dot -0.0
+59 best sampled gain in pp 0.45077128 mask 153 row 291 dot -0.0
+66 best sampled gain in pp 1.47542486 mask 136 row 377 dot -0.0
+68 best sampled gain in pp 0.0 mask 0 row 450 dot 0.0
+78 best sampled gain in pp 0.0 mask 153 row 362 dot -1.0
+79 best sampled gain in pp 0.0 mask 0 row 450 dot 0.0
+Conditional Markov
+7 best sampled gain in pp 0.49036712 mask 85 row 42 dot 0.30688808175570303
+8 best sampled gain in pp 1.05077481 mask 221 row 176 dot 0.38436892106470866
+18 best sampled gain in pp -0.12128737 mask 137 row 693 dot 1.0
+57 best sampled gain in pp 1.16553562 mask 221 row 414 dot 0.10795710587914267
+58 best sampled gain in pp 0.65781994 mask 221 row 555 dot 0.027770172579812784
+59 best sampled gain in pp 0.2032409 mask 221 row 571 dot 0.23557515995378256
+66 best sampled gain in pp 0.0 mask 153 row 329 dot 1.0
+68 best sampled gain in pp -2.5e-05 mask 4 row 693 dot 1.0
+78 best sampled gain in pp 0.01482578 mask 153 row 578 dot -0.7748730339210368
+79 best sampled gain in pp -2.5e-05 mask 4 row 693 dot 1.0
