@@ -1,0 +1,8 @@
+strength, copy opposite 0 0.3333333333333334
+strength, copy opposite 0.5 0.4583333333333331
+strength, copy opposite 0.9 0.5583333333333328
+strength, copy opposite 1 0.5833333333333335
+classical wins/18 10
+same branch guaranteed slack 2/43
+min slack opposite,same [np.float64(8.76043226716897e-07), np.float64(0.05232145707480128)]
+numpy 2.3.5 CPU seconds 0.712633777
