@@ -1,0 +1,8 @@
+integer 41084083517880 C1>= 1.1789272509124689 C2>= 1.28369560993375 Q1pair<= 2.34826295935975
+fair, reserve 2.3482566524515347 2.3326316524515347 gap>= 0.12998490148646874
+skip, wait (False, False) base loss, skips (np.float64(2.5518956341892), np.float64(0.0))
+skip, wait (True, False) base loss, skips (np.float64(2.3018956341892), np.float64(0.25))
+skip, wait (False, True) base loss, skips (np.float64(2.2303187200155596), np.float64(0.0))
+CPU 0.930085237
+reuse first sign on ties 2.3326316524515347 difference vs reserve 0.0
+final CPU 1.2237495109999998
