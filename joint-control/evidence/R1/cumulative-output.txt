@@ -1,0 +1,3 @@
+{'n': 8, 'C_lower': 2.375376986810693, 'C_upper': np.float64(2.598080133945711), 'Q_witness': 2.4286165235168156, 'certified_gap': -0.05323953670612269, 'beta_limit_from_separate_bounds': 0.733383924010254, 'terminal_only_Q': 1.4286165235168158, 'terminal_only_C_upper': 1.229092263902746}
+{'n': 16, 'C_lower': 2.4623924710806637, 'C_upper': np.float64(2.5518956341892), 'Q_witness': 2.3482566524515347, 'certified_gap': 0.11413581862912903, 'beta_limit_from_separate_bounds': 2.7614304579517164, 'terminal_only_Q': 1.3482566524515347, 'terminal_only_C_upper': 1.2838598718159837}
+CPU seconds 0.001232013000000004
