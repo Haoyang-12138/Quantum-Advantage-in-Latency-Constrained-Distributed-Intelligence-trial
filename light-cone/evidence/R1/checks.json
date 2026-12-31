@@ -1,0 +1,80 @@
+{
+  "test": "rejected early arrival by 1 ns",
+  "17": {
+    "ns": [
+      3406,
+      4641,
+      8715
+    ],
+    "first_ns": 67226281,
+    "end_ns": 7696578688,
+    "local_ns": 2573457,
+    "zero_net_ns": 2140895,
+    "params": [
+      21775,
+      20575
+    ],
+    "gumbel": {
+      "matched": 64,
+      "unique": 64,
+      "digest": "be14a93a176aef98c176d84a7298a13ddb87c210b12bce67ba82cf2fff72a89c"
+    },
+    "greedy": {
+      "matched": 64,
+      "unique": 40,
+      "digest": "0c7d87decac59ab900e1b3ab6cfe36fe9572420ac413092bd902bfc10f75d16b"
+    }
+  },
+  "43": {
+    "ns": [
+      3218,
+      4807,
+      8933
+    ],
+    "first_ns": 67226311,
+    "end_ns": 7696582528,
+    "local_ns": 2574503,
+    "zero_net_ns": 2165817,
+    "params": [
+      21775,
+      20575
+    ],
+    "gumbel": {
+      "matched": 64,
+      "unique": 64,
+      "digest": "b33ed9ee24961173bd947f1611fda158cd983f4a8fa72de56e955714a71e68da"
+    },
+    "greedy": {
+      "matched": 64,
+      "unique": 44,
+      "digest": "35b29b95fd0ae62bff2e0a1343c09a02e74ba4033e5792db4dd212c2768b4e0f"
+    }
+  },
+  "97": {
+    "ns": [
+      3160,
+      4969,
+      9539
+    ],
+    "first_ns": 67226859,
+    "end_ns": 7696652672,
+    "local_ns": 2657855,
+    "zero_net_ns": 2256535,
+    "params": [
+      21775,
+      20575
+    ],
+    "gumbel": {
+      "matched": 64,
+      "unique": 64,
+      "digest": "c01bf26d138bbdae07e15efe17e4bbdc24d52f14a209e8b2743f276fe8ef7522"
+    },
+    "greedy": {
+      "matched": 64,
+      "unique": 45,
+      "digest": "d4d64a29e060414f742c536a982bd40aa0d0bc5e7942fe9e98fdde5525d1574b"
+    }
+  },
+  "linux_maxrss_KiB": 32168,
+  "cpu_s": 2.941817378
+}
