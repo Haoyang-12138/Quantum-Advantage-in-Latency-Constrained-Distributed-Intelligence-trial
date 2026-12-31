@@ -1,0 +1,1 @@
+{"round":1,"stage":"calibration verified, awaiting report","training_cpu_s":24.6934456,"check_cpu_s":2.941817378,"audit_cpu_s":0.782854951,"charged_cpu_s_including_setup_margin":35,"limit_cpu_s":1200,"test_scored":false,"completed_marker":"../../rounds/R1.md"}
