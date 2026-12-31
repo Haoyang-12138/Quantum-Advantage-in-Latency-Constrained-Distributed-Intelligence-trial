@@ -1,0 +1,119 @@
+{
+  "title": "Light Cone Intelligence Trial",
+  "version": "design-v1",
+  "initial_status": "AUTHORIZED",
+  "completed_at_design": 0,
+  "automatic_execution": true,
+  "round_limit": 6,
+  "hard_reviews": [
+    2,
+    4,
+    6
+  ],
+  "budget": {
+    "paid": 0,
+    "max_cpu_minutes_by_round": [
+      20,
+      25,
+      40,
+      50,
+      25,
+      20
+    ],
+    "max_workers": 1,
+    "rollover": false
+  },
+  "seeds": [
+    17,
+    43,
+    97
+  ],
+  "bootstrap": {
+    "unit": "dialogue_or_prompt",
+    "paired": true,
+    "draws": 2000,
+    "seed": 771,
+    "confidence": 0.95
+  },
+  "network": {
+    "one_way_path_km": [
+      0,
+      200,
+      1000,
+      3000,
+      6000,
+      10000
+    ],
+    "primary_km": 6000,
+    "speed_km_s": 200000,
+    "bitrate_Mbps": [
+      10,
+      100,
+      1000
+    ],
+    "primary_Mbps": 100,
+    "per_message_overhead_bytes": 64,
+    "extra_one_way_ms_primary": 0,
+    "stress_extra_ms": [
+      0,
+      2,
+      10
+    ],
+    "jitter_seed": 171
+  },
+  "generation": {
+    "train": "I-IX",
+    "validation": "X",
+    "test": "XI-XII",
+    "context_chars": 128,
+    "output_chars": 128,
+    "prompts": 64,
+    "proposals": [
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "temperature": 1,
+    "primary": "shared_Gumbel",
+    "secondary": "greedy"
+  },
+  "dialogue": {
+    "revision": "e852981ae34990f4358979625854259302feaa78",
+    "files_per_split": {
+      "train": 20,
+      "dev": 4,
+      "test": 8
+    },
+    "split_selection": "lowest numeric file IDs",
+    "deadlines_ms": [
+      10,
+      30,
+      60,
+      120,
+      250,
+      500
+    ],
+    "primary_ms": 120,
+    "min_test_dialogues": 200,
+    "min_intervention_pairs_per_direction": 50
+  },
+  "gates": {
+    "max_extra_compute_ratio": 2,
+    "max_extra_wire_ratio": 2,
+    "max_memory_ratio_per_site": 1.25,
+    "min_quality_gain_vs_carry_pp": 5,
+    "min_opposite_site_change_pct": 10,
+    "min_rtt_saving_pct": 25,
+    "min_p95_saving_pct": 15,
+    "max_quality_loss_pp": 1,
+    "max_stale_increase_pp": 1
+  },
+  "verdict": [
+    "GO",
+    "PIVOT",
+    "STOP"
+  ],
+  "interval_hours": 1
+}
