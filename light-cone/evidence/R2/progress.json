@@ -1,0 +1,1 @@
+{"stage":"test completed; report is sole completion marker","dev_cpu_s":15.675382844,"test_cpu_s":11.092033827,"charged_with_setup_margin_s":45,"limit_s":1500,"initial_setup":"first dev launch stopped before loading data because local plan was missing; restored identical GitHub plan","freeze_commit":"c2e713645cbc4a08465eefabf0ca57b462fb99fa","test_openings":1}
